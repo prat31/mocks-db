@@ -29,6 +29,8 @@ dev = [
     "pytest",
     "pytest-asyncio",
     "flake8",
+    "build",
+    "twine",
 ]
 
 [project.scripts]
